@@ -1,0 +1,1 @@
+![](https://github.com/markramel/AmazingMart/blob/main/Azureamazingmart.png)
